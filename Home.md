@@ -6,4 +6,4 @@ Project uses [Jekyll](https://github.com/mojombo/jekyll) (blog-aware, static sit
 
 If you want to contribute, please, read the following guide:
 
-[https://github.com/EvercodeLab/zce-guide/wiki/Contribute]
+https://github.com/EvercodeLab/zce-guide/wiki/Contribute
