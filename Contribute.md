@@ -26,3 +26,14 @@ Each post should have following variables in YAML Front Matter:
 * layout - usually it is "post"
 * category - post category correlates with section of ZCE Exam
 
+## Content
+
+Original guide was structured in Google Docs and then published as [pdf](http://victimofbabylon.com/zce-php-53-study-guide). While the content transfer is happening, original doc is [available for anybody](https://docs.google.com/document/d/1GiLHFPV9dvLLsQfPj1f0WzYD1kBZ_EdAhspcxEEMWys/edit).
+
+In order to help transfer contents from doc to this guide, please, do the following:
+
+* Choose subsection to transfer
+* Create an issue with subsection title in it and state that you are working on it.
+* Format content using markdown as described earlier
+* Send Pull Request
+* Profit!
