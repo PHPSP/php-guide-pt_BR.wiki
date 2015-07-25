@@ -1,1 +1,1 @@
-[A Certificação PHP do TDC SP 2015__Referências da apresentação](https://github.com/PHPSP/php-guide-pt_BR/wiki/A-Certifica%C3%A7%C3%A3o-PHP-do-TDC-SP-2015---Refer%C3%AAncias-da-apresenta%C3%A7%C3%A3o)
+[A Certificação PHP do TDC SP 2015__Referências da apresentação](https://github.com/PHPSP/php-guide-pt_BR/wiki/A-Certifica%C3%A7%C3%A3o-PHP-do-TDC-SP-2015__Refer%C3%AAncias-da-apresenta%C3%A7%C3%A3o)
